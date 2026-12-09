@@ -136,8 +136,8 @@ The structure may evolve as the project grows.
 
 The project will be developed incrementally, following an initial MVP (Minimum Viable Product) approach.
 
-- [ ] Repository creation and initial documentation.
-- [ ] Backend solution setup.
+- [x] Repository creation and initial documentation.
+- [x] Backend solution setup.
 - [ ] Database configuration and data modeling.
 - [ ] User registration.
 - [ ] Authentication and authorization.
