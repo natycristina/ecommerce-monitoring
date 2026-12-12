@@ -1,0 +1,6 @@
+@MegaStore.WebApi_HostAddress = http://localhost:5041
+
+GET {{MegaStore.WebApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
