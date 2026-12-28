@@ -7,6 +7,8 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{827E0CD3-B72
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MegaStore.WebApi", "src\MegaStore.WebApi\MegaStore.WebApi.csproj", "{6C4194EF-E6D4-412A-BA06-61B74736996F}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MegaStore.Infrastructure", "src\MegaStore.Infrastructure\MegaStore.Infrastructure.csproj", "{99CECA0F-C184-4BE5-A1C9-28ED127CB1FD}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -29,11 +31,24 @@ Global
 		{6C4194EF-E6D4-412A-BA06-61B74736996F}.Release|x64.Build.0 = Release|Any CPU
 		{6C4194EF-E6D4-412A-BA06-61B74736996F}.Release|x86.ActiveCfg = Release|Any CPU
 		{6C4194EF-E6D4-412A-BA06-61B74736996F}.Release|x86.Build.0 = Release|Any CPU
+		{99CECA0F-C184-4BE5-A1C9-28ED127CB1FD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{99CECA0F-C184-4BE5-A1C9-28ED127CB1FD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{99CECA0F-C184-4BE5-A1C9-28ED127CB1FD}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{99CECA0F-C184-4BE5-A1C9-28ED127CB1FD}.Debug|x64.Build.0 = Debug|Any CPU
+		{99CECA0F-C184-4BE5-A1C9-28ED127CB1FD}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{99CECA0F-C184-4BE5-A1C9-28ED127CB1FD}.Debug|x86.Build.0 = Debug|Any CPU
+		{99CECA0F-C184-4BE5-A1C9-28ED127CB1FD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{99CECA0F-C184-4BE5-A1C9-28ED127CB1FD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{99CECA0F-C184-4BE5-A1C9-28ED127CB1FD}.Release|x64.ActiveCfg = Release|Any CPU
+		{99CECA0F-C184-4BE5-A1C9-28ED127CB1FD}.Release|x64.Build.0 = Release|Any CPU
+		{99CECA0F-C184-4BE5-A1C9-28ED127CB1FD}.Release|x86.ActiveCfg = Release|Any CPU
+		{99CECA0F-C184-4BE5-A1C9-28ED127CB1FD}.Release|x86.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
 	EndGlobalSection
 	GlobalSection(NestedProjects) = preSolution
 		{6C4194EF-E6D4-412A-BA06-61B74736996F} = {827E0CD3-B72D-47B6-A68D-7590B98EB39B}
+		{99CECA0F-C184-4BE5-A1C9-28ED127CB1FD} = {827E0CD3-B72D-47B6-A68D-7590B98EB39B}
 	EndGlobalSection
 EndGlobal
